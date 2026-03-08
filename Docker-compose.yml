@@ -1,0 +1,41 @@
+version: "3.8"
+
+services:
+
+  backend:
+    build: ./server
+    container_name: project-backend
+    ports:
+      - "5000:5000"
+    restart: always
+    environment:
+      DB_HOST: mysql
+      DB_USER: root
+      DB_PASSWORD: root
+      DB_NAME: projectdb
+    depends_on:
+      - mysql
+
+  frontend:
+    build: ./client
+    container_name: project-frontend
+    ports:
+      - "5173:5173"
+    restart: always
+    depends_on:
+      - backend
+
+  mysql:
+    image: mysql:8
+    container_name: project-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: projectdb
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+
+volumes:
+  mysql-data:

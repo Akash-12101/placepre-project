@@ -1,0 +1,158 @@
+.current-skills {
+  margin-bottom: 1.5rem;
+}
+
+.skill-tags-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.match-score-bar {
+  margin-bottom: 1.5rem;
+}
+
+.match-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.match-header h3 {
+  font-size: 1rem;
+}
+
+.match-value {
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--emerald-400);
+}
+
+.gap-section {
+  margin-bottom: 1.5rem;
+}
+
+.gap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.gap-item {
+  padding: 1rem 1.25rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--sage-600);
+  transition: all var(--transition-fast);
+}
+
+.gap-item:hover {
+  background: rgba(16, 185, 129, 0.05);
+  border-left-color: var(--emerald-500);
+}
+
+.gap-item.recommended {
+  border-left-color: var(--emerald-600);
+}
+
+.gap-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.35rem;
+}
+
+.gap-skill-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.gap-description {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.improvement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.improvement-card {
+  padding: 1.25rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  transition: all var(--transition-base);
+}
+
+.improvement-card:hover {
+  border-color: var(--emerald-600);
+  transform: translateY(-2px);
+}
+
+.improvement-card h4 {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+  color: var(--emerald-300);
+}
+
+.improvement-card p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+  line-height: 1.5;
+}
+
+.level-indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.level {
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.level.current {
+  background: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+}
+
+.level.target {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--emerald-400);
+}
+
+.level-arrow {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 2rem;
+  max-width: 480px;
+  margin: 2rem auto;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.empty-state h3 {
+  margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
